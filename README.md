@@ -23,7 +23,13 @@ Filum'u kullanmak için telefonunda ya da iPad'inde de Filum olmalı. iPhone ve 
 3. Açılan pencerede Ekran Kaydı ve Erişilebilirlik izinlerini ver.
 4. Menü çubuğundaki Filum simgesine tıkla, **Başlat**'a bas. Sonra **Yeni cihaz eşle…** ile telefonunu bir kez eşle.
 
-Yeni sürüme geçmek için Filum'dan çık, yeni dosyadaki Filum'u eskisinin yerine koy. Eşleşmiş cihazların kalır.
+## Yeni sürüme geçmek
+
+Filum, 0.3.0'dan beri kendini günceller: menü çubuğundaki Filum simgesine, sonra **Güncellemeleri Denetle…**'ye tıkla. Filum günde
+bir kez kendisi de bu sayfaya bakar ve yeni sürümü haber verir; sen tıklamadan hiçbir şey kurulmaz. Bunu Ayarlar'dan kapatabilirsin.
+
+0.2.0 kullanıyorsan yeni sürümü bir kez elle kur: Filum'dan çık, yeni dosyadaki Filum'u eskisinin yerine koy. Eşleşmiş cihazların
+kalır.
 
 ## Dosya gerçekten bizden mi?
 
@@ -55,8 +61,11 @@ Apple silicon, not on Intel Macs.
 You also need Filum on your iPhone or iPad. That app is not publicly available yet.
 
 **Install:** open `Filum-….dmg`, drag **Filum** onto **Applications** and open it from there. Allow Screen Recording and
-Accessibility, press **Start** in the menu bar, then pair your phone once with **Pair a new device…**. To update, quit Filum and
-replace it with the new one. Paired devices stay.
+Accessibility, press **Start** in the menu bar, then pair your phone once with **Pair a new device…**.
+
+**Updates:** since 0.3.0 Filum updates itself. Click the Filum icon in the menu bar, then **Check for Updates…**. Filum also looks at
+this page once a day and only tells you; nothing is installed before you click, and you can turn this off in Settings. If you have
+0.2.0, install the new version once by hand: quit Filum and replace it with the new one. Paired devices stay.
 
 **Is the file genuine?** Every version is signed with an Apple Developer ID and has passed Apple's automated security scan
 (notarization). If somebody changes the app inside, macOS does not open it. A `.sha256` file with the checksum is next to each
