@@ -20,7 +20,8 @@ Filum'u kullanmak için telefonunda ya da iPad'inde de Filum olmalı. iPhone ve 
 
 1. `Filum-….dmg` dosyasını indir ve aç.
 2. **Filum**'u yanındaki **Applications** klasörüne sürükle ve oradan aç.
-3. Açılan pencerede Ekran Kaydı ve Erişilebilirlik izinlerini ver.
+3. Açılan pencerede Ekran Kaydı ve Erişilebilirlik izinlerini ver. macOS 27.3 ve sonrasında Erişilebilirlik izninin sayfası
+   **Sistem ve Uygulama Korumasını Geçersiz Kılma** adını taşır. Filum seni oraya götürür ve adımları gösterir.
 4. Menü çubuğundaki Filum simgesine tıkla, **Başlat**'a bas. Sonra **Yeni cihaz eşle…** ile telefonunu bir kez eşle.
 
 ## Yeni sürüme geçmek
@@ -61,7 +62,8 @@ Apple silicon, not on Intel Macs.
 You also need Filum on your iPhone or iPad. That app is not publicly available yet.
 
 **Install:** open `Filum-….dmg`, drag **Filum** onto **Applications** and open it from there. Allow Screen Recording and
-Accessibility, press **Start** in the menu bar, then pair your phone once with **Pair a new device…**.
+Accessibility, press **Start** in the menu bar, then pair your phone once with **Pair a new device…**. From macOS 27.3 the page of the
+Accessibility permission is called **System & App Protection Override**. Filum takes you there and shows the steps.
 
 **Updates:** since 0.3.0 Filum updates itself. Click the Filum icon in the menu bar, then **Check for Updates…**. Filum also looks at
 this page once a day and only tells you; nothing is installed before you click, and you can turn this off in Settings. If you have
